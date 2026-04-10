@@ -1,0 +1,15 @@
+# Prerequisites
+*.d
+
+# Compiled Object files
+*.o
+
+# Executables
+final
+*.exe
+*.out
+*.app
+
+# OS generated files
+.DS_Store
+Thumbs.db
